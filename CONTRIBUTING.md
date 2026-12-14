@@ -19,3 +19,8 @@ Thank you for your interest in contributing to **AnchorLab**!
 - Use clear, modular ES module helpers in `lib/`.
 - Preserve existing Light/Dark theme CSS variables and `shadcn/ui`-inspired card geometry.
 - Ensure FastAPI endpoints remain backwards-compatible with `GET /api/anchors` and `POST /api/anchors`.
+
+## Collision Auditor Checklist
+
+- Verify `position-try-fallbacks` (`flip-block`, `flip-inline`) across narrow viewports.
+- Confirm `popoverTarget` attributes remain valid in React 19 JSX.
